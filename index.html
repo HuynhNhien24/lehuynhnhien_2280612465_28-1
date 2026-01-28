@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar__inner">
+        <h1 class="title">Product Management</h1>
+        <div class="actions">
+          <button id="btnUseLocal" class="btn btn--ghost" type="button">Local</button>
+          <button id="btnFetchApi" class="btn" type="button">API</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="status">
+        <span id="statusText">Sẵn sàng.</span>
+      </div>
+      <section class="table" aria-live="polite">
+        <div id="grid" class="table__body"></div>
+      </section>
+    </main>
+
+    <div id="modal" class="modal" aria-hidden="true">
+      <div class="modal__backdrop" data-close="1"></div>
+      <div class="modal__panel" role="dialog" aria-modal="true" aria-label="Product detail">
+        <button class="modal__close" type="button" data-close="1">✕</button>
+        <div class="modal__content">
+          <div class="modal__media">
+            <img id="modalImg" class="modal__img" alt="" />
+          </div>
+          <div class="modal__info">
+            <div class="modal__titleRow">
+              <span id="modalId" class="badge"></span>
+              <h2 id="modalTitle" class="modal__title"></h2>
+            </div>
+            <div id="modalSlug" class="slug"></div>
+            <div id="modalPrice" class="modal__price"></div>
+            <div id="modalCategory" class="modal__cat"></div>
+            <p id="modalDesc" class="modal__desc"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
