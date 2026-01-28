@@ -18,6 +18,51 @@
     </header>
 
     <main class="container">
+      <section class="panel">
+        <div class="panel__header">
+          <h2 class="panel__title">Post Form</h2>
+          <span id="formMode" class="badge badge--ghost">Create</span>
+        </div>
+        <form id="postForm" class="form">
+          <div class="form__row">
+            <label class="form__field">
+              <span class="form__label">ID (auto)</span>
+              <input id="postId" class="input" type="text" readonly placeholder="(auto)" />
+            </label>
+            <label class="form__field">
+              <span class="form__label">Title</span>
+              <input id="postTitle" class="input" type="text" required />
+            </label>
+            <label class="form__field">
+              <span class="form__label">Slug</span>
+              <input id="postSlug" class="input" type="text" />
+            </label>
+          </div>
+          <div class="form__row">
+            <label class="form__field">
+              <span class="form__label">Price</span>
+              <input id="postPrice" class="input" type="number" min="0" step="1" required />
+            </label>
+            <label class="form__field">
+              <span class="form__label">Category</span>
+              <input id="postCategory" class="input" type="text" required />
+            </label>
+            <label class="form__field">
+              <span class="form__label">Image URL</span>
+              <input id="postImage" class="input" type="url" placeholder="https://..." />
+            </label>
+          </div>
+          <label class="form__field">
+            <span class="form__label">Description</span>
+            <textarea id="postDesc" class="input input--textarea" rows="3" required></textarea>
+          </label>
+          <div class="form__actions">
+            <button class="btn" type="submit">Save</button>
+            <button id="btnResetForm" class="btn btn--ghost" type="button">Reset</button>
+          </div>
+        </form>
+      </section>
+
       <div class="status">
         <span id="statusText">Sẵn sàng.</span>
       </div>
@@ -43,6 +88,29 @@
             <div id="modalPrice" class="modal__price"></div>
             <div id="modalCategory" class="modal__cat"></div>
             <p id="modalDesc" class="modal__desc"></p>
+
+            <section class="comments">
+              <div class="comments__header">
+                <h3 class="comments__title">Comments</h3>
+                <span id="commentsCount" class="badge badge--ghost">0</span>
+              </div>
+              <div id="commentsList" class="comments__list"></div>
+              <form id="commentForm" class="comments__form">
+                <input id="commentId" type="hidden" />
+                <label class="form__field">
+                  <span class="form__label">Author</span>
+                  <input id="commentAuthor" class="input" type="text" required />
+                </label>
+                <label class="form__field">
+                  <span class="form__label">Content</span>
+                  <textarea id="commentContent" class="input input--textarea" rows="2" required></textarea>
+                </label>
+                <div class="form__actions">
+                  <button class="btn" type="submit">Save Comment</button>
+                  <button id="btnResetComment" class="btn btn--ghost" type="button">Reset</button>
+                </div>
+              </form>
+            </section>
           </div>
         </div>
       </div>

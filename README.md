@@ -1,5 +1,9 @@
 # Products - JSON → Object → UI
 
+## Thông tin sinh viên
+- Họ tên: Lê Huỳnh Nhiên
+- MSSV: 2280612465
+
 ## Yêu cầu
 - Copy data JSON về (đã đặt trong `data.js`)
 - Convert JSON sang object (`Product.fromApiJson()` trong `app.js`)
